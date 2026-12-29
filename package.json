@@ -1,0 +1,1 @@
+{"name":"bibliobio","version":"2.0.0","scripts":{"start":"node server.js"},"dependencies":{"bcryptjs":"^2.4.3","express":"^4.21.0","jsonwebtoken":"^9.0.2","mysql2":"^3.11.0"}}
